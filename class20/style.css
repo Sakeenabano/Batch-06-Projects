@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F3F7FC;
+    font-family: Arial;
+}
+
+.card {
+    width: 95%;
+    margin: auto;
+    background-color: white;
+}
+
+/* Header */
+
+.header {
+    background-color: #011a3e;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Menu */
+
+.menu button {
+    background-color: #011a3e;
+    color: white;
+    border: none;
+    margin: 5px;
+}
+
+/* Container */
+
+.container {
+    background-color: #011a3e;
+    color: white;
+    padding: 50px 30px;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Box */
+
+.box {
+    width: 60%;
+}
+
+.box h3 {
+    color: #477FD1;
+}
+
+.box h1 {
+    font-size: 40px;
+}
+
+.box p {
+    margin: 15px 0;
+}
+
+/* View Work Button */
+
+.box button {
+    background-color: #043478;
+    color: white;
+    padding: 8px;
+    border: none;
+}
+
+/* Circle */
+
+.box2 {
+    width: 120px;
+    height: 120px;
+    background-color: #A9D5FF;
+    border: 8px solid #043478;
+    transform: rotate(45deg);
+}
+
+/* Projects */
+
+.projects {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+}
+
+.projects button {
+    width: 28%;
+    height: 75px;
+    background-color: #E5F0FF;
+    color: #477FD1;
+    border: none;
+}

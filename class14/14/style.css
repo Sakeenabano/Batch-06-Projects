@@ -1,0 +1,24 @@
+.container{
+    display:flex
+}
+.box1{
+    width: 50%;
+    height: 1000px;
+    background-color: white;
+    border: 5px solid;
+    border-color: black;
+}
+body{
+    text-align: center;
+}
+.box2{
+    width: 50%;
+    height:1000px;
+}
+.div{
+    border:5px solid;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../14/img/bg1.jpeg);
+}
